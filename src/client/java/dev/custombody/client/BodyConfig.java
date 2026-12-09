@@ -26,6 +26,41 @@ public final class BodyConfig {
 
     private BodyConfig() {}
 
+    public static void resetDefaults() {
+        overallScale = 1.0f;
+        width = 1.0f;
+        depth = 1.0f;
+        separation = 1.0f;
+        verticalOffset = 0.0f;
+        leftScale = 1.0f;
+        rightScale = 1.0f;
+        enabled = true;
+        showWithArmor = true;
+        thirdPerson = true;
+    }
+
+    public static void applyNaturalPreset() {
+        overallScale = 0.90f;
+        width = 0.95f;
+        depth = 0.90f;
+        separation = 0.95f;
+        verticalOffset = 0.0f;
+        leftScale = 1.0f;
+        rightScale = 1.0f;
+        enabled = true;
+    }
+
+    public static void applyFullPreset() {
+        overallScale = 1.10f;
+        width = 1.15f;
+        depth = 1.15f;
+        separation = 1.05f;
+        verticalOffset = 0.0f;
+        leftScale = 1.0f;
+        rightScale = 1.0f;
+        enabled = true;
+    }
+
     public static void load() {
         Properties p = new Properties();
         if (Files.isRegularFile(FILE)) {
