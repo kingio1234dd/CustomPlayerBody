@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "custom_player_body",
+  "version": "${version}",
+  "name": "Custom Player Body",
+  "description": "Client-side player body customization framework.",
+  "authors": ["kingio1234dd"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.custombody.client.CustomPlayerBodyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
