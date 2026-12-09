@@ -20,7 +20,7 @@ public final class CustomPlayerBodyClient implements ClientModInitializer {
         );
         KeyMapping openEditor = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.custom_player_body.open_editor",
-                InputConstants.Type.KEYSYM,
+                InputConstants.Type.KEYBOARD,
                 InputConstants.KEY_O,
                 category
         ));
