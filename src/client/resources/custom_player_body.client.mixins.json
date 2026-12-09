@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.custombody.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ModelPartAccessor",
+    "PlayerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
